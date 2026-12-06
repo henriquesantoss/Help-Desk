@@ -1,5 +1,10 @@
 # HelpDesk Pro SaaS (Multi-Tenant) — PostgreSQL + Node.js + Vite (JavaScript)
 
+## Autores
+- Henrique Alvares de Campos Santos
+- Gabriel Cédric Carvalho Damazio
+- Matheus Henrique Barbosa de Andrade
+
 Sistema de Help Desk **Multi-Empresa (Opção 1 SaaS: tabela `empresas` + `empresa_id`)** com **3 roles por empresa** (`cliente`, `tecnico`, `admin`), **6 tabelas** no PostgreSQL 18, portal white-label (`/portal/:slug`) e seção visual integrada para **Arquitetura**, **Diagrama Entidade-Relacionamento (DER)** e **Modelo Relacional**.
 
 ---
